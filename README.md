@@ -1,8 +1,11 @@
-# Karnage Blink (Android)
+<div align="center">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Karnage Blink Icon" width="84" />
+  <h1>Karnage Blink (Android)</h1>
+  <p>Android companion app for the <strong>Karnage Blink</strong> wireless gaming mouse (T331 HID protocol).</p>
+  <img src="app/src/main/res/drawable/mouse_blink.png" alt="Karnage Blink Gaming Mouse" width="220" />
+</div>
 
-Android companion app for the **Karnage Blink** wireless gaming mouse (T331 HID protocol), built with **Kotlin**, **Jetpack Compose**, **Material 3**, and **Jetpack Glance** home screen widgets.
-
-It talks directly to the mouse over **USB OTG** (wired `248A:5D2E` / 2.4 GHz dongle `249A:5C2F`) and monitors **BLE** battery levels (`248A:8266`) — no PC required.
+Built with **Kotlin**, **Jetpack Compose**, **Material 3**, and **Jetpack Glance** home screen widgets. It talks directly to the mouse over **USB OTG** (wired `248A:5D2E` / 2.4 GHz dongle `249A:5C2F`) and monitors **BLE** battery levels (`248A:8266`) — no PC required.
 
 ## Features
 
