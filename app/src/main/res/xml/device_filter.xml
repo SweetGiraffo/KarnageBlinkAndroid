@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Karnage Blink T331 Wired USB (0x248A : 0x5D2E) -->
+    <usb-device vendor-id="9354" product-id="23854" />
+    <!-- Karnage Blink T331 2.4GHz Dongle (0x249A : 0x5C2F) -->
+    <usb-device vendor-id="9370" product-id="23599" />
+</resources>
